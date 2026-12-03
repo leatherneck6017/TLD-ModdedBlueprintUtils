@@ -1,5 +1,8 @@
 # ModdedBlueprintUtils
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-ModdedBlueprintUtils/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-ModdedBlueprintUtils/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-ModdedBlueprintUtils/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-ModdedBlueprintUtils/releases/latest)
+
 A MelonLoader utility mod for The Long Dark that figures out which other mod added a crafting blueprint. It was written to support [CraftingSearch](https://github.com/leatherneck6017/TLD-CraftingSearch) and any other mod that needs a reliable source for "who added this recipe."
 
 ## Features
