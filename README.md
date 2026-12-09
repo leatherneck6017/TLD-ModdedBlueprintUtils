@@ -15,7 +15,7 @@ A MelonLoader utility mod for The Long Dark that figures out which other mod add
 
 ## Requirements
 
-- The Long Dark (v2.60)
+- The Long Dark (tested on v2.61)
 - MelonLoader v0.7.2
 
 [ModComponent](https://github.com/ds5678/ModComponent) is not required to load this mod. If you use `.modcomponent` packs, keep them in your `Mods` folder so they can be matched by pack name. Blueprints added by other Melon mods can still be attributed from the call stack when that information is available.
