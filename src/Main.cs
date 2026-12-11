@@ -10,7 +10,7 @@ using HarmonyLib;
 using MelonLoader;
 using MelonLoader.Utils;
 
-[assembly: MelonInfo(typeof(ModdedBlueprintUtils.BlueprintInfoMod), "ModdedBlueprintUtils", "1.0.0", "leatherneck6017")]
+[assembly: MelonInfo(typeof(ModdedBlueprintUtils.BlueprintInfoMod), "ModdedBlueprintUtils", "1.0.1", "leatherneck6017")]
 [assembly: MelonGame("Hinterland", "TheLongDark")]
 
 namespace ModdedBlueprintUtils
